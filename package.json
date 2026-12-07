@@ -17,7 +17,7 @@
   "devDependencies": {
     "@hono/vite-build": "^1.11.1",
     "@hono/vite-dev-server": "^0.26.1",
-    "@playwright/test": "^1.65.1",
+    "@playwright/test": "^1.65.2",
     "@types/node": "^24.10.1",
     "autoprefixer": "^10.7.0",
     "jsdom": "^27.4.0",
